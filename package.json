@@ -1,6 +1,6 @@
 {
   "name": "eslint-plugin-enact",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "author": "Jason Robitaille <jason.robitaille@lge.com>",
   "description": "Enact specific linting rules for ESLint",
   "main": "index.js",
@@ -22,7 +22,7 @@
   "dependencies": {
     "doctrine": "^3.0.0",
     "jsx-ast-utils": "^3.3.5",
-    "minimatch": "^11.0.15"
+    "minimatch": "^11.0.31"
   },
   "peerDependencies": {
     "eslint": ">=10.0.0"
@@ -44,6 +44,6 @@
   },
   "overrides": {
     "glob": "^14.0.2",
-    "minimatch": "^11.0.15"
+    "minimatch": "^11.0.31"
   }
 }
