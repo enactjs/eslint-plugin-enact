@@ -2,6 +2,10 @@
 
 The following is a curated list of changes in the Enact eslint plugin:
 
+## [3.0.1] - (December 31, 2026)
+
+* Updated dependencies.
+
 ## [3.0.0] - (November 9, 2026)
 
 * Updated Enact ESLint config to v10 including eslint related modules.
